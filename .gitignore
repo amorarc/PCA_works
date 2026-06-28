@@ -1,0 +1,25 @@
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Heavy model/data files
+*.pt
+*.bin
+*.npy
+*.safetensors
+*.gguf
+
+# ChromaDB stores
+*_chromadb/
+
+# Large CSVs (leaderboard dumps)
+hf_leaderboard_v*.csv
+arena_leaderboard.csv
+artificial_analysis.csv
